@@ -5,15 +5,9 @@
 // own history tracking would record the previous page's title. In GA, the
 // stream's "Page changes based on browser history events" (Enhanced
 // measurement › Page views › advanced) must be off, or page changes count twice.
-// Consent Mode v2: everything is denied before `config`; a choice stored in
-// this browser is applied right after, and the banner updates it
-// (`consent.svelte.ts`).
-import {
-	CONSENT_DEFAULTS,
-	CONSENT_KEY,
-	consentUpdate,
-	parseConsent,
-} from "./consent";
+// Consent Mode v2: analytics storage is granted from the first page load and
+// there is no cookie banner (business decision 2026-11-30); the ad_* signals
+// stay denied, as the site runs no ads.
 
 declare global {
 	interface Window {
@@ -38,14 +32,6 @@ export function isNewPage(from: URL | null | undefined, to: URL): boolean {
 	return !from || from.pathname !== to.pathname || from.search !== to.search;
 }
 
-function storedConsent() {
-	try {
-		return parseConsent(localStorage.getItem(CONSENT_KEY), Date.now());
-	} catch {
-		return null;
-	}
-}
-
 function loadGtag(id: string): void {
 	window.dataLayer = window.dataLayer || [];
 	window.gtag = function gtag() {
@@ -53,9 +39,12 @@ function loadGtag(id: string): void {
 		// eslint-disable-next-line prefer-rest-params
 		window.dataLayer.push(arguments);
 	};
-	window.gtag?.("consent", "default", CONSENT_DEFAULTS);
-	const stored = storedConsent();
-	if (stored) window.gtag?.("consent", "update", consentUpdate(stored));
+	window.gtag?.("consent", "default", {
+		ad_storage: "denied",
+		ad_user_data: "denied",
+		ad_personalization: "denied",
+		analytics_storage: "granted",
+	});
 	window.gtag?.("js", new Date());
 	window.gtag?.("config", id, { send_page_view: false });
 	const script = document.createElement("script");

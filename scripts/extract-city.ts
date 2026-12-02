@@ -66,20 +66,24 @@ export const SLUGS: Record<string, string> = {
 	Gera: "gera",
 };
 
-/** `alt` of the logo strip images → keys of `customerLogos`. */
+/**
+ * `alt` of the logo strip images → keys of `customerLogos`. The designs still
+ * show five logos the site replaced on 2026-12-02; each maps to the logo that
+ * took its place, so a re-import keeps the new ones in the design's order.
+ */
 const LOGO_KEYS: Record<string, string> = {
 	Berlin: "berlin",
-	Dumax: "dumax",
+	Dumax: "treureal",
 	"Harte Hausverwaltung": "harte",
-	HSP: "hsp",
-	raumgold: "raumgold",
+	HSP: "quarterback",
+	raumgold: "bundesbank",
 	Schleicher: "schleicher",
 	Vitec: "vitec",
 	Wagner: "wagner",
 	"Werne Immobilien": "werne",
-	"Neckar Immobilienverwaltung": "neckar",
+	"Neckar Immobilienverwaltung": "reltix",
 	Niesen: "niesen",
-	"Pro Gera Immobilien": "progera",
+	"Pro Gera Immobilien": "ligbau",
 	"Landeshauptstadt München": "lhm",
 };
 

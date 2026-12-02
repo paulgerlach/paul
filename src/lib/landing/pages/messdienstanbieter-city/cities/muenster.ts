@@ -46,18 +46,18 @@ const content: RegionContent = {
 	logoStrip: {
 		text: "Hausverwaltungen von Nord bis Süd setzen auf Heidi.",
 		logos: [
-			"raumgold",
-			"neckar",
+			"bundesbank",
+			"reltix",
 			"schleicher",
 			"werne",
 			"berlin",
-			"hsp",
-			"progera",
+			"quarterback",
+			"ligbau",
 			"wagner",
 			"vitec",
 			"harte",
 			"niesen",
-			"dumax",
+			"treureal",
 		],
 	},
 	noWait: {

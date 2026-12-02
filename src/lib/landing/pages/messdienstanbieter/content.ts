@@ -45,18 +45,18 @@ const content: RegionContent = {
 	logoStrip: {
 		text: "Bundesweit rechnen Hausverwaltungen schon mit Heidi ab.",
 		logos: [
-			"reltix",
+			"neckar",
 			"schleicher",
 			"niesen",
-			"ligbau",
+			"progera",
 			"harte",
 			"vitec",
-			"bundesbank",
-			"treureal",
+			"raumgold",
+			"dumax",
 			"berlin",
 			"wagner",
 			"werne",
-			"quarterback",
+			"hsp",
 		],
 	},
 	noWait: {

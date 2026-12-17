@@ -1,0 +1,1 @@
+ALTER TABLE "self_service_results" ALTER COLUMN "id" DROP DEFAULT;

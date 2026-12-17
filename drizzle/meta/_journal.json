@@ -22,6 +22,13 @@
 			"when": 1793034592409,
 			"tag": "0002_self_service_bucket",
 			"breakpoints": true
+		},
+		{
+			"idx": 3,
+			"version": "7",
+			"when": 1797495932183,
+			"tag": "0003_self_service_id_no_default",
+			"breakpoints": true
 		}
 	]
 }

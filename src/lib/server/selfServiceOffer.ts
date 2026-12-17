@@ -52,6 +52,7 @@ import { getDb } from "$lib/server/db";
 import { selfServiceResults } from "$lib/server/db/schema";
 import { checkIPRateLimit } from "$lib/server/rateLimit";
 import { putObject, removeObjects, signedUploadUrl } from "$lib/server/storage";
+import { uuidv7 } from "$lib/server/uuid";
 import { sendWebhookEventOrThrow } from "$lib/server/webhooks";
 
 export const BUCKET = "self-service";
@@ -198,7 +199,7 @@ export async function handleSelfServiceOffer(
 			return { status: "invalid" };
 		}
 
-		id = row?.id ?? randomUUID();
+		id = row?.id ?? uuidv7();
 		const before = row?.data.files ?? [];
 		const known = new Map(before.map((f) => [f.path, f]));
 		const kept: StoredFile[] = [];

@@ -34,14 +34,16 @@ export const leads = pgTable(
 	],
 );
 
-// The Zählercheck's offers on /self-service, one row per offer: `token` is the
+// The Zählercheck's offers on /self-service, one row per offer: `id` is a
+// UUIDv7 the server makes (`$lib/server/uuid.ts`; rows from before 2026-12-17
+// have random ones), so it sorts by creation time; `token` is the
 // secret in the result page's URL (/self-service-result/<token>), which only
 // shows it; the visitor's browser updates the row with its own key
 // (`edit_key_hash`, SHA-256). `data` holds the answers as asked, the raw
 // state and the uploaded files (bucket `self-service`, under `<id>/`). Only
 // the server reads and writes it, so RLS is on without a policy.
 export const selfServiceResults = pgTable("self_service_results", {
-	id: uuid().defaultRandom().primaryKey().notNull(),
+	id: uuid().primaryKey().notNull(),
 	token: text().notNull().unique(),
 	edit_key_hash: text().notNull(),
 	offer_number: text().notNull(),

@@ -1,9 +1,26 @@
 import { describe, expect, it } from "vitest";
+import { isCitySlug } from "$lib/landing/pages/messdienstanbieter-city/cities";
 import { REDIRECTS, redirectFor, withQuery } from "./redirects";
 
 describe("redirectFor", () => {
-	it("redirects no old URL: each is a page again", () => {
-		expect(Object.keys(REDIRECTS)).toHaveLength(0);
+	it("sends a merged blog post to its replacement", () => {
+		expect(redirectFor("/blog/messdienst-berlin")).toEqual({
+			to: "/messdienst/berlin",
+			status: 301,
+		});
+		expect(Object.keys(REDIRECTS)).toHaveLength(193);
+	});
+
+	it("never redirects twice, nor to a city without a page", () => {
+		for (const { to } of Object.values(REDIRECTS)) {
+			expect(redirectFor(to)).toBeNull();
+			const city = to.match(/^\/messdienst\/(.+)$/)?.[1];
+			if (city) expect(isCitySlug(city)).toBe(true);
+			else expect(to).toMatch(/^\/blog\/[a-z0-9-]+$/);
+		}
+	});
+
+	it("keeps the pages that are back at their old URL", () => {
 		for (const path of ["/preise", "/geraete", "/datenschutzhinweise"])
 			expect(redirectFor(path)).toBeNull();
 	});

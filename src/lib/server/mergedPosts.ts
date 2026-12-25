@@ -36,7 +36,6 @@ const MERGED_POSTS: Record<string, string[]> = {
 	"/blog/digitale-verbrauchsinformation": [
 		"monatliche-verbrauchsinformation",
 		"unterjaehrige-verbrauchsinformation",
-		"unterjaehrige-verbrauchsinformation-ausnahmen",
 		"unterjaehrige-verbrauchsinformation-pflicht",
 		"uvi-loesung",
 		"uvi-unterjaehrige-verbrauchsinformation",

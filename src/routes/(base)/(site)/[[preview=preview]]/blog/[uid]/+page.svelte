@@ -11,6 +11,7 @@
 	const context: BlogContext = $derived({
 		tags: data.post.tags,
 		author: data.author,
+		updated: data.updated,
 	});
 </script>
 
@@ -18,6 +19,8 @@
 	<!-- Post images come straight from Prismic's CDN (Next proxied them through
 	     /_next/image), so open that connection before the parser finds them. -->
 	<link rel="preconnect" href="https://images.prismic.io" />
+	<!-- eslint-disable-next-line svelte/no-at-html-tags (escaped in articleJsonLd) -->
+	{@html data.jsonLd}
 </svelte:head>
 
 <!-- Next had id="content relative" (KI-13). -->
@@ -30,6 +33,6 @@
 		</div>
 		<RecommendedPosts {...data.recommended} />
 	</div>
-	<FAQSection />
+	<FAQSection items={data.faq} />
 	<Kostenfrei />
 </main>

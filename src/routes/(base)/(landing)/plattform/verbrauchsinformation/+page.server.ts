@@ -11,10 +11,9 @@ export const load: PageServerLoad = () => {
 	return {
 		seo: {
 			// Drafts for the content owner (plan §4.4).
-			title:
-				"uVI: unterjährige Verbrauchsinformation für Ihre Mieter | Heidi Systems",
+			title: "Verbrauchsinformation (uVI) für Mieter | Heidi Systems",
 			description:
-				"Heidi stellt die monatliche Verbrauchsinformation nach § 6a HeizkostenV automatisch für jede Wohnung bereit: Verbrauch in kWh, Vergleich mit Vormonat, Vorjahresmonat und Durchschnitt. Ohne Aufwand für Ihr Team.",
+				"Die monatliche Verbrauchsinformation nach § 6a HeizkostenV, automatisch für jede Wohnung: Verbrauch in kWh und alle Pflichtvergleiche.",
 			ogTitle: "uVI: Unterjährige Verbrauchsinformation mit Heidi",
 			// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 			noindex: !LAUNCHED,

@@ -6,10 +6,9 @@ import type { PageServerLoad } from "./$types";
 export const load: PageServerLoad = () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Sicherheit & Datenschutz: Ihre Daten bleiben in Deutschland | Heidi Systems",
+		title: "Sicherheit und Datenschutz | Heidi Systems",
 		description:
-			"Heidi speichert Verbrauchs-, Stamm- und Mieterdaten auf Servern in Deutschland und verarbeitet sie nach DSGVO und BDSG. Welche Daten wo liegen und wer Ihr Vertragspartner ist.",
+			"Ihre Verbrauchs-, Stamm- und Mieterdaten liegen auf Servern in Deutschland und werden nach DSGVO und BDSG verarbeitet. Alle Details im Überblick.",
 		ogTitle: "Ihre Daten bleiben in Deutschland.",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

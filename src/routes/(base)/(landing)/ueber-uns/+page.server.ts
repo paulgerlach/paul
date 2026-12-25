@@ -7,7 +7,7 @@ export const load: PageServerLoad = () => ({
 		// Drafts for the content owner (plan §4.7).
 		title: "Über uns: Messdienst aus Berlin | Heidi Systems",
 		description:
-			"Heidi Systems übernimmt für Hausverwaltungen den kompletten Messdienst: eigene Funkzähler, kostenlose Installation, Ablesung per Funk und die Heizkostenabrechnung auf Knopfdruck.",
+			"Heidi Systems übernimmt für Hausverwaltungen den kompletten Messdienst: Funkzähler, kostenlose Installation, Fernablesung und Abrechnung.",
 		ogTitle: "Messdienst, wie er heute sein sollte.",
 		// Until its go-live gate is done (plan §4.7). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

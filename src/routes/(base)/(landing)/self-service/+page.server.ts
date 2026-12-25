@@ -7,7 +7,7 @@ export const load: PageServerLoad = () => ({
 		// Drafts for the content owner (go-live gate §2).
 		title: "Self-Service: Zählerbedarf selbst erfassen | Heidi Systems",
 		description:
-			"Zählerbedarf in wenigen Minuten erfassen: Fragen beantworten oder Heizkostenabrechnung hochladen und sofort Geräteliste, Gateway-Planung und vorläufigen Kostenvoranschlag erhalten. Kostenlos und unverbindlich.",
+			"Fragen beantworten oder Heizkostenabrechnung hochladen und sofort Geräteliste, Gateway-Planung und Kostenvoranschlag erhalten. Kostenlos.",
 		ogTitle: "Heidi Self-Service: Ihr Zählerbedarf in wenigen Minuten",
 		// Until its go-live gate is done (§2).
 		noindex: !LAUNCHED,

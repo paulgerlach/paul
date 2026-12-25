@@ -7,10 +7,9 @@ import type { Actions, PageServerLoad } from "./$types";
 export const load: PageServerLoad = async () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Portfolio-Checker: Messdienstverträge prüfen und auswerten | Heidi Systems",
+		title: "Portfolio-Check: Messdienstverträge prüfen | Heidi",
 		description:
-			"Kostenlos und unverbindlich: Laden Sie Messdienstverträge, Nachträge und Preisblätter hoch. Heidi prüft jedes Dokument, analysiert Laufzeiten und Fristen und zeigt für jede Liegenschaft den nächsten Schritt.",
+			"Laden Sie Ihre Messdienstverträge hoch: Heidi prüft Laufzeiten und Fristen und zeigt für jede Liegenschaft den nächsten Schritt. Kostenlos.",
 		ogTitle: "Vertragsunterlagen hochladen. Heidi liest den Rest.",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

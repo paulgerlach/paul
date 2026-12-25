@@ -6,10 +6,9 @@ import type { PageServerLoad } from "./$types";
 export const load: PageServerLoad = () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Heidi Installationstool: Zähler tauschen und digital dokumentieren | Heidi Systems",
+		title: "Installationstool für den Zählertausch | Heidi Systems",
 		description:
-			"Ein Link, ein digitaler Zwilling, zwei Fotos pro Zähler: Mit dem Heidi Installationstool ist jeder Zählertausch beim ersten Termin dokumentiert. Danach liest Heidi die Funkzähler aus der Ferne ab.",
+			"Jeder Zählertausch ist beim ersten Termin dokumentiert, mit zwei Fotos pro Zähler. Danach liest Heidi die Funkzähler aus der Ferne ab.",
 		ogTitle:
 			"Das Heidi Installationstool: Einmal in die Wohnung, dann nie wieder.",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.

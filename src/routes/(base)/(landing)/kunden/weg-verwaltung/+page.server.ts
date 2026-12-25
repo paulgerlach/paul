@@ -6,10 +6,9 @@ import type { PageServerLoad } from "./$types";
 export const load: PageServerLoad = () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Heizkostenabrechnung für WEG-Verwaltungen: rechtzeitig vor der ETV | Heidi Systems",
+		title: "Messdienst für WEG-Verwaltungen | Heidi Systems",
 		description:
-			"Heidi liefert WEG-Verwaltungen die Heizkostenabrechnung rechtzeitig vor der Eigentümerversammlung, nachvollziehbar für jede Einheit. Der Wechsel des Messdienstes passt zur ETV, mit einer Vollmacht statt vieler Termine.",
+			"Die Heizkostenabrechnung liegt rechtzeitig vor der Eigentümerversammlung vor, nachvollziehbar für jede Einheit. Der Wechsel passt zu Ihrer ETV.",
 		ogTitle: "Heizkostenabrechnung für WEG-Verwaltungen mit Heidi",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { page } from "$app/state";
+	import { breadcrumbJsonLd } from "./breadcrumbs";
 	import {
 		DEFAULT_DESCRIPTION,
 		DEFAULT_OG_IMAGE,
@@ -49,6 +50,8 @@
 		/>
 		<link rel="canonical" href={canonical} />
 		<link rel="alternate" hreflang="de-DE" href={canonical} />
+		<!-- eslint-disable-next-line svelte/no-at-html-tags (escaped in breadcrumbJsonLd) -->
+		{@html breadcrumbJsonLd(page.url.pathname, title)}
 	{/if}
 	<meta property="og:title" content={ogTitle} />
 	<meta property="og:description" content={ogDescription} />

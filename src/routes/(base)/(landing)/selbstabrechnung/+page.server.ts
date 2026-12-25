@@ -5,8 +5,7 @@ import type { PageServerLoad } from "./$types";
 export const load: PageServerLoad = () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Heizkostenabrechnung selbst erstellen: Zählerdaten von Heidi | Heidi Systems",
+		title: "Heizkosten selbst abrechnen | Heidi Systems",
 		description:
 			"Sie erstellen die Heizkostenabrechnung selbst, Heidi liefert die Daten: Funkzähler, Fernablesung aller Zähler und Übergabe direkt in Ihr ERP- oder CRM-System.",
 		ogTitle: "Sie rechnen ab. Heidi liefert die Daten.",

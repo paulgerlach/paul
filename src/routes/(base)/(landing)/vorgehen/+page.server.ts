@@ -5,8 +5,7 @@ import type { PageServerLoad } from "./$types";
 export const load: PageServerLoad = () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"So geht Heidi vor: in drei Schritten zum digitalen Messdienst | Heidi Systems",
+		title: "In drei Schritten zum neuen Messdienst | Heidi Systems",
 		description:
 			"Bedarfsanalyse, Installation der Funktechnik, Verbrauchsanalyse und Abrechnung: So rüstet Heidi Ihren Bestand auf fernablesbare Zähler um. Alles aus einer Hand.",
 		ogTitle: "So geht Heidi vor. In drei Schritten digital.",

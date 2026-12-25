@@ -6,6 +6,7 @@ import {
 	ROUTE_HEIZKOSTENABRECHNUNG_PRUEFEN,
 	ROUTE_HKVO_LEITFADEN,
 	ROUTE_MESSDIENSTWECHSEL,
+	ROUTE_PRIVATE_VERMIETER,
 	ROUTE_SCHNITTSTELLEN,
 	ROUTE_UPGRADE_NOW,
 } from "$lib/routes";
@@ -128,7 +129,10 @@ const TOPICS: { offer: BlogOffer; faq: FAQItemType[]; uids: string[] }[] = [
 		],
 	},
 	{
-		offer: { label: "Geräte ansehen", href: ROUTE_GERAETE },
+		offer: {
+			label: "Heidi für private Vermieter",
+			href: ROUTE_PRIVATE_VERMIETER,
+		},
 		faq: BLOG_FAQS.umlage,
 		uids: [
 			"miete-warmwasserzaehler-umlagefaehig",

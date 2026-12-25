@@ -6,9 +6,9 @@ import type { PageLoad } from "./$types";
 export const load: PageLoad = () => ({
 	seo: {
 		// Drafts for the content owner (go-live gate §7).
-		title: "Demo buchen: Heidi mit Ihrem eigenen Bestand sehen | Heidi Systems",
+		title: "Demo mit Ihrem eigenen Bestand buchen | Heidi Systems",
 		description:
-			"Kostenlose Demo per Video-Call oder Telefon: Live-Dashboard, Portfolio-Check Ihrer Messdienstverträge und alle Fragen zum Wechsel. Wenige Fragen beantworten, dann Wunschtermin im Kalender wählen.",
+			"Kostenlose Demo per Video-Call oder Telefon: Live-Dashboard, Portfolio-Check und alle Fragen zum Wechsel. Wunschtermin direkt wählen.",
 		ogTitle: "Sehen Sie Heidi mit Ihrem eigenen Bestand.",
 		// Until its go-live gate is done (§7).
 		noindex: !LAUNCHED,

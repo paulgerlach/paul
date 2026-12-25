@@ -12,7 +12,7 @@ export const load: PageServerLoad = async () => ({
 		// Drafts for the content owner (go-live gate §4).
 		title: "Kontakt: Sprechen Sie mit uns | Heidi Systems",
 		description:
-			"Angebot, Wechsel, laufender Vertrag oder Partnerschaft: Schreiben Sie Heidi Systems oder buchen Sie einen Termin. Ihr persönlicher Ansprechpartner meldet sich bei Ihnen.",
+			"Fragen zu Angebot, Wechsel, Vertrag oder Partnerschaft? Schreiben Sie Heidi Systems oder buchen Sie einen Termin mit einem Ansprechpartner.",
 		ogTitle: "Kontakt zu Heidi: persönlich und direkt",
 		// Until its go-live gate is done (§4).
 		noindex: !LAUNCHED,

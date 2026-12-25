@@ -8,9 +8,9 @@ import type { Actions, PageServerLoad } from "./$types";
 export const load: PageServerLoad = ({ url }) => ({
 	seo: {
 		// Drafts for the content owner (plan §4.5).
-		title: "Hilfe-Center: Antworten zu Messdienst und Heizkostenabrechnung",
+		title: "Hilfe-Center zu Messdienst und Abrechnung | Heidi",
 		description:
-			"Antworten zu Messdienstwechsel, Montage, Funkablesung, unterjähriger Verbrauchsinformation und Heizkostenabrechnung. Finden Sie Ihre Frage oder sprechen Sie mit Ihrem Ansprechpartner.",
+			"Antworten zu Messdienstwechsel, Montage, Funkablesung, Verbrauchsinformation und Heizkostenabrechnung. Oder fragen Sie Ihren Ansprechpartner.",
 		ogTitle: "Wie können wir helfen?",
 		// Until its go-live gate is done (plan §4.5). A search URL (?q=) stays
 		// noindex after that; its canonical is /hilfe, since Seo builds it from

@@ -6,7 +6,7 @@ import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async () => ({
 	seo: {
-		title: "Umrüstpflicht 2026: Zähler fernablesbar machen | Heidi Systems",
+		title: "Umrüstpflicht 2026: Zähler auf Funk | Heidi Systems",
 		description:
 			"Bis 31.12.2026 müssen Heizkostenverteiler und Wärmezähler fernablesbar sein, sonst dürfen Mieter um 3\u00a0% kürzen. Heidi rüstet um, die Installation ist kostenlos.",
 		ogTitle: "Nur noch wenige Monate bis zur Umrüstpflicht.",

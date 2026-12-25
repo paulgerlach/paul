@@ -15,7 +15,7 @@ import { ROUTE_HOME } from "$lib/routes";
 export const VOICES_ID = "stimmen";
 
 export const hero = {
-	pill: "Kundenreferenzen",
+	pill: "Erfahrungen mit Heidi Systems",
 	h1: "Was Verwaltungen über Heidi",
 	h1Accent: "sagen.",
 	lead: "Hausverwaltungen in ganz Deutschland rechnen mit Heidi ab. Hier kommen sie selbst zu Wort.",

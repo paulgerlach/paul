@@ -7,7 +7,7 @@ export const load: PageServerLoad = () => ({
 		// start: the page replaces the live /preise.
 		title: "Preise: Gerätemiete und Heizkostenabrechnung | Heidi Systems",
 		description:
-			"Sie zahlen pro verbautem Gerät und pro Wohnung für die Heizkostenabrechnung. Gerätemiete, Wartung und Abrechnung legen Sie als Betriebskosten auf die Mieter um.",
+			"Sie zahlen pro Gerät und pro Wohnung für die Heizkostenabrechnung. Die Kosten sind meist umlagefähig, nicht aber die Miete für Rauchwarnmelder.",
 		ogTitle:
 			"Sie zahlen pro verbautem Gerät. Und reichen es an die Mieter weiter.",
 	},

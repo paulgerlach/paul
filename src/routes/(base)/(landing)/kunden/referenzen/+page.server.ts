@@ -4,10 +4,9 @@ import type { PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = () => ({
 	seo: {
-		// The business's URL list (url-changes.csv): drafts for the content
-		// owner (go-live gate §2).
-		title: "Kundenreferenzen | Heidi",
-		description: "Was Hausverwaltungen über Heidi sagen.",
+		title: "Heidi Systems Erfahrungen: Das sagen Kunden",
+		description:
+			"Erfahrungen mit Heidi Systems: Kunden berichten über pünktliche Ablesung, automatische Verbrauchserfassung und die Installation der Zähler.",
 		// Until its go-live gate is done (§2).
 		noindex: !LAUNCHED,
 		keepCanonical: true,

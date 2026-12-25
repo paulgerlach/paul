@@ -112,7 +112,6 @@ const MERGED_POSTS: Record<string, string[]> = {
 		"warmwasserzaehler-digital",
 		"warmwasserzaehler-funk",
 		"wasserzaehler-fernablesung",
-		"wasserzaehler-fernablesung-nachruesten",
 		"wasserzaehler-fernablesung-pflicht",
 		"wasserzaehler-mit-fernablesung",
 	],

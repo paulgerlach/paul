@@ -8,7 +8,7 @@ describe("redirectFor", () => {
 			to: "/messdienst/berlin",
 			status: 301,
 		});
-		expect(Object.keys(REDIRECTS)).toHaveLength(193);
+		expect(Object.keys(REDIRECTS)).toHaveLength(192);
 	});
 
 	it("never redirects twice, nor to a city without a page", () => {

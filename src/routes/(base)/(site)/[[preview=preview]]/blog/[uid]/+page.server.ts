@@ -1,12 +1,12 @@
 import { error } from "@sveltejs/kit";
 import { asImageSrc } from "@prismicio/client";
-import { getBlogPost, getLatestPosts } from "$lib/server/blog";
+import { getBlogPost, getRecommendedPosts } from "$lib/server/blog";
 import type { SeoData } from "$lib/seo/site";
 
 export const load = async ({ fetch, cookies, params }) => {
-	const [result, latest] = await Promise.all([
+	const [result, recommended] = await Promise.all([
 		getBlogPost({ fetch, cookies }, params.uid),
-		getLatestPosts({ fetch, cookies }, { limit: 4 }),
+		getRecommendedPosts({ fetch, cookies }, params.uid),
 	]);
 	if (!result) error(404);
 
@@ -17,7 +17,7 @@ export const load = async ({ fetch, cookies, params }) => {
 	return {
 		post,
 		author,
-		recommended: latest.filter((p) => p.uid !== post.uid).slice(0, 3),
+		recommended,
 		// Next used the generic "Heidi Systems" title for every post (KI-12).
 		seo: {
 			title,

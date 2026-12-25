@@ -2,6 +2,8 @@ import * as prismic from "@prismicio/client";
 import type { CreateClientConfig } from "@prismicio/svelte/kit";
 import type { Content, ImageField } from "@prismicio/client";
 import { createClient } from "$lib/prismicio";
+import { cleanPostLinks } from "$lib/server/blogLinks";
+import { relatedTo, type BlogOffer } from "$lib/server/blogTopics";
 import { isLivePost } from "$lib/server/mergedPosts";
 
 const newestFirst = {
@@ -133,6 +135,30 @@ export async function getLatestPosts(
 	return results.filter(isLivePost).slice(0, limit).map(toSummary);
 }
 
+/** What a post recommends: its topic's posts, or the newest without a topic. */
+export async function getRecommendedPosts(
+	config: CreateClientConfig,
+	uid: string,
+): Promise<{ posts: PostSummary[]; offer: BlogOffer | null }> {
+	const related = relatedTo(uid);
+	if (!related) {
+		const latest = await getLatestPosts(config, { limit: 4 });
+		return {
+			posts: latest.filter((p) => p.uid !== uid).slice(0, 3),
+			offer: null,
+		};
+	}
+	const { results } = await createClient(config).getByUIDs(
+		"blogpost",
+		related.uids,
+		{ graphQuery: summaryGraphQuery },
+	);
+	const posts = related.uids.flatMap(
+		(id) => results.find((post) => post.uid === id) ?? [],
+	);
+	return { posts: posts.map(toSummary), offer: related.offer };
+}
+
 /** Passed to the blog post's `<SliceZone>` as `context`. */
 export type BlogContext = {
 	tags: string[];
@@ -156,7 +182,7 @@ export async function getBlogPost(config: CreateClientConfig, uid: string) {
 			? await client.getByUID("author", link.uid).catch(() => null)
 			: null;
 
-	return { post, author };
+	return { post: cleanPostLinks(post), author };
 }
 
 /** Every post's URL and last change, for the sitemap. */

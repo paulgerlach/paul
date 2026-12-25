@@ -28,7 +28,7 @@
 		>
 			<SliceZone slices={data.post.data.slices} {components} {context} />
 		</div>
-		<RecommendedPosts posts={data.recommended} />
+		<RecommendedPosts {...data.recommended} />
 	</div>
 	<FAQSection />
 	<Kostenfrei />

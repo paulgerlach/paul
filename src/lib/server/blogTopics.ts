@@ -37,6 +37,7 @@ const TOPICS: { offer: BlogOffer; uids: string[] }[] = [
 			"funkzaehler-wasser-pflicht",
 			"funkzaehler-wasser-kosten",
 			"funkzaehler-nachruesten",
+			"wasserzaehler-fernablesung-nachruesten",
 			"fernablesbare-zaehler-kosten",
 			"funkablesung",
 			"funkzaehler-heizung-gesundheitsschaedlich",

@@ -2,6 +2,7 @@ import * as prismic from "@prismicio/client";
 import type { CreateClientConfig } from "@prismicio/svelte/kit";
 import type { Content, ImageField } from "@prismicio/client";
 import { createClient } from "$lib/prismicio";
+import { isLivePost } from "$lib/server/mergedPosts";
 
 const newestFirst = {
 	field: "document.first_publication_date",
@@ -88,7 +89,7 @@ function toSummary(post: Content.BlogpostDocument): PostSummary {
 type Client = ReturnType<typeof createClient>;
 
 /**
- * Every blog post matching `params`, newest first. Replaces `getAllByType`,
+ * Every live blog post matching `params`, newest first. Replaces `getAllByType`,
  * which sleeps 500 ms between pages (~1 s for the 237 posts); this reads the
  * page count from page 1 and fetches the rest in parallel.
  */
@@ -103,7 +104,7 @@ async function getAllPosts(
 			client.getByType("blogpost", { ...query, page: i + 2 }),
 		),
 	);
-	return [first, ...rest].flatMap((page) => page.results);
+	return [first, ...rest].flatMap((page) => page.results).filter(isLivePost);
 }
 
 /** All posts (optionally only those with one of `tags`), newest first. */
@@ -126,9 +127,10 @@ export async function getLatestPosts(
 	const { results } = await createClient(config).getByType("blogpost", {
 		orderings: newestFirst,
 		graphQuery: summaryGraphQuery,
-		pageSize: limit,
+		// Merged posts are dropped below, so one page of 100 leaves enough.
+		pageSize: 100,
 	});
-	return results.map(toSummary);
+	return results.filter(isLivePost).slice(0, limit).map(toSummary);
 }
 
 /** Passed to the blog post's `<SliceZone>` as `context`. */

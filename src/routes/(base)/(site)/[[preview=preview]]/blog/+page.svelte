@@ -24,7 +24,7 @@
 			<p
 				class="mx-auto max-w-6xl text-center text-7xl leading-[1.1] font-semibold max-megalarge:text-6xl max-large:text-5xl max-medium:text-4xl max-small:text-3xl"
 			>
-				Melde dich für unseren Newsletter für Werbetreibende an.
+				Melde dich für unseren Newsletter an.
 			</p>
 			<p class="text-center text-lg font-semibold max-large:text-base">
 				Du wirst als Erstes über Unternehmensneuigkeiten, Events und Insights

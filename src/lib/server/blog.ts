@@ -164,9 +164,22 @@ export type BlogContext = {
 	tags: string[];
 	/** Resolved here because slices can't load data themselves (Next's BlogAuthor did). */
 	author: Content.AuthorDocument | null;
+	/** ISO date of the last change. */
+	updated?: string;
 };
 
-/** A post with its author, or `null` if the UID doesn't exist. */
+/** ISO 8601 as W3C wants it: Prismic writes the offset as "+0000". */
+const isoDate = (date: string) => date.replace(/([+-]\d{2})(\d{2})$/, "$1:$2");
+
+/** The name in an author document. */
+export function authorName(author: Content.AuthorDocument | null) {
+	for (const slice of author?.data.slices ?? []) {
+		if (slice.slice_type === "first_name") return slice.primary.authorname;
+	}
+	return null;
+}
+
+/** A post with its author and dates, or `null` if the UID doesn't exist. */
 export async function getBlogPost(config: CreateClientConfig, uid: string) {
 	const client = createClient(config);
 	const post = await client.getByUID("blogpost", uid).catch((e) => {
@@ -182,7 +195,15 @@ export async function getBlogPost(config: CreateClientConfig, uid: string) {
 			? await client.getByUID("author", link.uid).catch(() => null)
 			: null;
 
-	return { post: cleanPostLinks(post), author };
+	const published =
+		findSlice<Content.BlogImageSlice>(post, "blog_image")?.primary
+			.creationdate || isoDate(post.first_publication_date);
+	return {
+		post: cleanPostLinks(post),
+		author,
+		published,
+		updated: isoDate(post.last_publication_date),
+	};
 }
 
 /** Every post's URL and last change, for the sitemap. */
@@ -194,7 +215,6 @@ export async function getSitemapPosts(config: CreateClientConfig) {
 	});
 	return posts.map((post) => ({
 		uid: post.uid ?? "",
-		// Prismic writes the offset as "+0000"; sitemaps need "+00:00" (W3C).
-		lastmod: post.last_publication_date.replace(/([+-]\d{2})(\d{2})$/, "$1:$2"),
+		lastmod: isoDate(post.last_publication_date),
 	}));
 }

@@ -55,7 +55,7 @@
 	<meta property="og:url" content={canonical} />
 	<meta property="og:site_name" content="Heidi Systems" />
 	<meta property="og:locale" content="de_DE" />
-	<meta property="og:type" content="website" />
+	<meta property="og:type" content={seo.ogType ?? "website"} />
 	<meta property="og:image" content={ogImage} />
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta name="twitter:title" content={ogTitle} />

@@ -27,7 +27,7 @@ test("blog post uses its meta title and resolves document links", async ({
 	await expect(page.locator("main#content.relative")).toBeAttached(); // KI-13
 	// Rich-text links to other posts (empty href in Next, KI-10).
 	await expect(
-		page.locator('.richTextBlock a[href="/blog/funkzaehler"]').first(),
+		page.locator('.richTextBlock a[href="/blog/funkablesung"]').first(),
 	).toBeAttached();
 });
 

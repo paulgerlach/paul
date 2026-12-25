@@ -39,6 +39,8 @@ export type SeoData = {
 	ogTitle?: string;
 	ogDescription?: string;
 	ogImage?: string;
+	/** Defaults to "website". */
+	ogType?: "article";
 	noindex?: boolean;
 	/** Keep the self-referencing canonical on a noindex page (a city page before its go-live). */
 	keepCanonical?: boolean;

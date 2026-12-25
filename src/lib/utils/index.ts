@@ -18,5 +18,5 @@ export function formatDate(input?: string): string {
 	const [year, month, day] = input.split("-");
 	const monthName = months[parseInt(month, 10) - 1];
 
-	return `${parseInt(day, 10)} ${monthName} ${year}`;
+	return `${parseInt(day, 10)}. ${monthName} ${year}`;
 }

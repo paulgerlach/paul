@@ -9,6 +9,9 @@
 	type Props = SliceComponentProps<Content.BlogImageSlice, BlogContext>;
 
 	let { slice, context }: Props = $props();
+
+	const created = $derived(slice.primary.creationdate ?? "");
+	const updated = $derived(context?.updated?.slice(0, 10) ?? "");
 </script>
 
 <div
@@ -22,7 +25,9 @@
 		{/each}
 	</div>
 	<span class="blogImageDate text-sm text-gray-500 max-medium:text-base">
-		{slice.primary.creationdate ? formatDate(slice.primary.creationdate) : ""}
+		{updated > created
+			? `Aktualisiert am ${formatDate(updated)}`
+			: formatDate(created)}
 	</span>
 	<CopyLinkButton />
 </div>

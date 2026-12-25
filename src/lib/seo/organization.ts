@@ -1,4 +1,4 @@
-import { PHONE } from "$lib/company";
+import { PHONE, SOCIALS } from "$lib/company";
 import { SITE_URL } from "$lib/seo/site";
 
 /**
@@ -26,7 +26,7 @@ export const organizationJsonLd = {
 				contactType: "customer service",
 				availableLanguage: ["de", "en"],
 			},
-			sameAs: [],
+			sameAs: SOCIALS.map(({ href }) => href),
 		},
 		{
 			"@type": "WebSite",

@@ -1,8 +1,9 @@
-import type { Handle, HandleServerError } from "@sveltejs/kit";
+import { redirect, type Handle, type HandleServerError } from "@sveltejs/kit";
 import { redirectFor, withQuery } from "$lib/server/redirects";
 
-// The old URLs redirect before routing: their routes are gone. A Response
-// rather than redirect(), so the CDN may cache it like the sitemap.
+// The old URLs redirect before routing. A Response rather than redirect(), so
+// the CDN may cache it like the sitemap; only the client router's data requests
+// (a link clicked inside the site) need redirect(), which answers them as JSON.
 export const handle: Handle = ({ event, resolve }) => {
 	const { method } = event.request;
 	const hit =
@@ -10,10 +11,12 @@ export const handle: Handle = ({ event, resolve }) => {
 			? redirectFor(event.url.pathname)
 			: null;
 	if (!hit) return resolve(event);
+	const location = withQuery(hit.to, event.url.search);
+	if (event.isDataRequest) redirect(hit.status, location);
 	return new Response(null, {
 		status: hit.status,
 		headers: {
-			location: withQuery(hit.to, event.url.search),
+			location,
 			"cache-control": "s-maxage=3600, stale-while-revalidate=86400",
 		},
 	});

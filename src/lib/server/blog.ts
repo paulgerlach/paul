@@ -166,6 +166,7 @@ export async function getSitemapPosts(config: CreateClientConfig) {
 	});
 	return posts.map((post) => ({
 		uid: post.uid ?? "",
-		lastmod: post.last_publication_date,
+		// Prismic writes the offset as "+0000"; sitemaps need "+00:00" (W3C).
+		lastmod: post.last_publication_date.replace(/([+-]\d{2})(\d{2})$/, "$1:$2"),
 	}));
 }

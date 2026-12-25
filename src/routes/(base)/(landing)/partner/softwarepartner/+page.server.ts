@@ -11,10 +11,9 @@ import type { Actions, PageServerLoad } from "./$types";
 export const load: PageServerLoad = async () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Softwarepartner werden: Messdienstdaten in Ihrer Software | Heidi Systems",
+		title: "Softwarepartner werden | Heidi Systems",
 		description:
-			"Werden Sie Softwarepartner von Heidi Systems: Verbräuche, Heizkostenabrechnungen und Stammdaten fließen direkt in Ihre ERP-, CRM- oder Abrechnungssoftware. Eine Anbindung, keine doppelte Pflege für Ihre Kunden.",
+			"Verbräuche, Heizkostenabrechnungen und Stammdaten fließen direkt in Ihre ERP-, CRM- oder Abrechnungssoftware. Eine Anbindung für alle Kunden.",
 		ogTitle: "Softwarepartner von Heidi Systems",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

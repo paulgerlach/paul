@@ -6,10 +6,9 @@ import type { PageServerLoad } from "./$types";
 export const load: PageServerLoad = () => ({
 	seo: {
 		// Drafts for the content owner (go-live gate §3).
-		title:
-			"Funkzähler: Heizkostenverteiler, Wasserzähler und Rauchwarnmelder | Heidi Systems",
+		title: "Funkzähler für Wärme und Wasser | Heidi Systems",
 		description:
-			"Heizkostenverteiler, Wärme- und Wasserzähler, Rauchwarnmelder und Funk-Gateway von Heidi: fernablesbar, wie ab 1.1.2027 vorgeschrieben, ohne Ablesetermin in der Wohnung.",
+			"Heizkostenverteiler, Wärme- und Wasserzähler, Rauchwarnmelder und Gateway von Heidi: per Funk ablesbar, ohne Ablesetermin in der Wohnung.",
 		ogTitle: "Funkzähler von Heidi: fernablesbar, ohne Termin in der Wohnung",
 		// Until its go-live gate is done (§3).
 		noindex: !LAUNCHED,

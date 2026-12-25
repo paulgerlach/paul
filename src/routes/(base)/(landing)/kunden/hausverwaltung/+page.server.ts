@@ -6,10 +6,9 @@ import type { PageServerLoad } from "./$types";
 export const load: PageServerLoad = () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Messdienst für Hausverwaltungen: Zähler, Ablesung und Heizkostenabrechnung | Heidi Systems",
+		title: "Messdienst für Hausverwaltungen | Heidi Systems",
 		description:
-			"Heidi übernimmt für Hausverwaltungen Funkzähler, Fernablesung und Heizkostenabrechnung aus einer Hand. Ohne Ablesetermine, mit Verbrauchsinfo für Ihre Mieter und Daten direkt in Ihrer Software.",
+			"Funkzähler, Fernablesung und Heizkostenabrechnung aus einer Hand: ohne Ablesetermine, mit Verbrauchsinfo für Mieter und Daten in Ihrer Software.",
 		ogTitle: "Messdienst für Hausverwaltungen mit Heidi",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

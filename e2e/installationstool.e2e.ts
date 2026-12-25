@@ -30,7 +30,9 @@ test("renders with its own layout, SEO tags and FAQ data", async ({ page }) => {
 	const response = await page.goto(PATH);
 	expect(response?.status()).toBe(200);
 	expect(response?.headers()["cache-control"]).toContain("s-maxage=60");
-	await expect(page).toHaveTitle(/^Heidi Installationstool/);
+	await expect(page).toHaveTitle(
+		"Installationstool für den Zählertausch | Heidi Systems",
+	);
 	await expect(page.locator("h1")).toHaveCount(1);
 	await expect(
 		page.getByRole("heading", {

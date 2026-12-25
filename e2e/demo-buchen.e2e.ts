@@ -24,7 +24,9 @@ test("renders with its own layout and SEO tags", async ({ page }) => {
 	const response = await page.goto(PATH);
 	expect(response?.status()).toBe(200);
 	expect(response?.headers()["cache-control"]).toContain("s-maxage=60");
-	await expect(page).toHaveTitle(/^Demo buchen:/);
+	await expect(page).toHaveTitle(
+		"Demo mit Ihrem eigenen Bestand buchen | Heidi Systems",
+	);
 	await expect(page.locator("h1")).toHaveCount(1);
 	await expect(page.locator("h1")).toHaveText(
 		"Sehen Sie Heidi mit Ihrem eigenen Bestand.",

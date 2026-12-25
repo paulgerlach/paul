@@ -8,10 +8,9 @@ import type { Actions, PageServerLoad } from "./$types";
 export const load: PageServerLoad = async () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Messdienst für private Vermieter: Zähler, Ablesung und Heizkostenabrechnung ab 2 Wohnungen | Heidi Systems",
+		title: "Messdienst für private Vermieter | Heidi Systems",
 		description:
-			"Heidi übernimmt für private Vermieter Funkzähler, Ablesung und die Heizkostenabrechnung nach HKVO, schon ab zwei Wohneinheiten, mit festem Ansprechpartner und ohne Ablesetermine.",
+			"Funkzähler, Ablesung und Heizkostenabrechnung schon ab zwei Wohnungen. Mit festem Ansprechpartner und ohne Ablesetermine.",
 		ogTitle: "Ihre Wohnungen. Unser Messdienst. Ihre Ruhe.",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

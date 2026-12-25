@@ -6,10 +6,9 @@ import type { PageServerLoad } from "./$types";
 export const load: PageServerLoad = () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Heidi Systems in den Verbänden: VDIV, DEUMESS und bved | Heidi Systems",
+		title: "Partner in VDIV, DEUMESS und bved | Heidi Systems",
 		description:
-			"Heidi Systems ist Kooperationspartner des VDIV und in den Verbänden DEUMESS und bved vernetzt. Für korrekte Daten, faire Abrechnungen und verlässliche Partner im Messdienst.",
+			"Heidi Systems ist Kooperationspartner des VDIV und in den Verbänden DEUMESS und bved vernetzt. Für korrekte Daten und faire Abrechnungen.",
 		ogTitle: "Heidi Systems in den Verbänden der Branche",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

@@ -5,10 +5,9 @@ import type { PageServerLoad } from "./$types";
 export const load: PageServerLoad = () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Heizkostenabrechnung prüfen: kostenloser Checker für Mieter | Heidi Systems",
+		title: "Heizkostenabrechnung prüfen: Gratis-Check | Heidi",
 		description:
-			"Laden Sie Ihre Heizkostenabrechnung hoch oder geben Sie die Werte ein: Der Checker prüft sie gegen Heizkostenverordnung und BGB und zeigt, ob Sie kürzen dürfen oder eine Nachzahlung entfällt. Mit Musterschreiben.",
+			"Heizkostenabrechnung hochladen oder Werte eingeben: Der Checker zeigt Mietern, ob sie kürzen dürfen. Kostenlos und mit Musterschreiben.",
 		ogTitle: "Heizkostenabrechnung jetzt überprüfen.",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

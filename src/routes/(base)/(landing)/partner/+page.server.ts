@@ -15,9 +15,9 @@ import type { Actions, PageServerLoad } from "./$types";
 export const load: PageServerLoad = async () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title: "Partnerschaften: Mit Heidi zusammenarbeiten | Heidi Systems",
+		title: "Partner von Heidi Systems werden",
 		description:
-			"Sie haben ein Produkt, ein Netzwerk oder eine Idee, die zu Heidi passt? Heidi Systems arbeitet mit Softwareanbietern, Installationsbetrieben, Verbänden und Messdienstanbietern zusammen. Lassen Sie uns sprechen.",
+			"Heidi arbeitet mit Softwareanbietern, Installationsbetrieben, Verbänden und Messdiensten zusammen. Lassen Sie uns über Ihre Idee sprechen.",
 		ogTitle: "Partnerschaften mit Heidi Systems",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

@@ -7,7 +7,7 @@ export const load: PageServerLoad = () => ({
 		// Drafts for the content owner (go-live gate §2).
 		title: "Bleimessung im Trinkwasser nach TrinkwV | Heidi",
 		description:
-			"Bleimessung im Trinkwasser: Grenzwerte, Pflichten zu Bleileitungen nach Trinkwasserverordnung und Ablauf. Heidi organisiert die Messung für Ihre Liegenschaften, durch eine zugelassene Untersuchungsstelle.",
+			"Grenzwerte, Pflichten zu Bleileitungen und Ablauf der Messung. Heidi organisiert sie für Ihre Liegenschaften über eine zugelassene Stelle.",
 		ogTitle: "Blei im Trinkwasser? Messen statt vermuten.",
 		// Until its go-live gate is done (§2).
 		noindex: !LAUNCHED,

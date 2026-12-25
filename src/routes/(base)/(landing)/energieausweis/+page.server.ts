@@ -7,10 +7,9 @@ import type { Actions, PageServerLoad } from "./$types";
 export const load: PageServerLoad = async () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Energieausweis online beantragen: Verbrauchs- und Bedarfsausweis | Heidi Systems",
+		title: "Energieausweis online beantragen | Heidi Systems",
 		description:
-			"Verbrauchsausweis ab 69,95 €, Bedarfsausweis ab 99,95 €: rechtsgültig nach GEG, online selbst erfasst oder mit unserem Expertenteam per Video-Call oder vor Ort. Der Check zeigt in vier Fragen, welchen Ausweis Sie brauchen.",
+			"Verbrauchsausweis ab 69,95 €, Bedarfsausweis ab 99,95 €, rechtsgültig nach GEG. Der Check zeigt in vier Fragen, welchen Ausweis Sie brauchen.",
 		ogTitle: "Der Energieausweis für Ihre Liegenschaft.",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

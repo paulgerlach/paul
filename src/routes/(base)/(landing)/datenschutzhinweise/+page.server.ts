@@ -7,7 +7,7 @@ export const load: PageServerLoad = () => ({
 		// Indexed: the page replaces a live URL.
 		title: "Datenschutzerklärung | Heidi Systems",
 		description:
-			"Wie Heidi Systems personenbezogene Daten verarbeitet, wenn Sie diese Website nutzen oder mit uns Kontakt aufnehmen: Verantwortlicher, Zwecke, Empfänger und Ihre Rechte nach DSGVO.",
+			"Welche personenbezogenen Daten Heidi Systems auf dieser Website verarbeitet, zu welchem Zweck, und welche Rechte Sie nach der DSGVO haben.",
 	},
 	landing: DEFAULT_CHROME,
 });

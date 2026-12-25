@@ -11,10 +11,9 @@ import type { Actions, PageServerLoad } from "./$types";
 export const load: PageServerLoad = async () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Nachfolge für Messdienstanbieter: Ihr Messdienst in guten Händen | Heidi Systems",
+		title: "Nachfolge für Messdienste | Heidi Systems",
 		description:
-			"Sie führen einen Messdienst und suchen eine Nachfolge? Heidi Systems führt Kunden, Geräte und Verträge verlässlich weiter. Vertraulich, persönlich und mit Respekt vor dem, was Sie aufgebaut haben.",
+			"Sie suchen eine Nachfolge für Ihren Messdienst? Heidi Systems führt Kunden, Geräte und Verträge verlässlich weiter. Vertraulich und persönlich.",
 		ogTitle: "Nachfolge für Messdienstanbieter mit Heidi",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

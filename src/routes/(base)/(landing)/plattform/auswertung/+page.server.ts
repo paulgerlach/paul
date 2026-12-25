@@ -7,10 +7,9 @@ import type { Actions, PageServerLoad } from "./$types";
 export const load: PageServerLoad = async () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Heidi Auswertung: Verbräuche Ihres Bestands klar ausgewertet | Heidi Systems",
+		title: "Verbrauchsauswertung für Ihren Bestand | Heidi Systems",
 		description:
-			"Heidi wertet die Funkdaten aller Zähler für jede Liegenschaft aus: geprüfte Werte, Vergleich im Portfolio, Jahresverlauf zum Vorjahr, Hinweise mit nächsten Schritten und Berichte für Eigentümer.",
+			"Heidi wertet die Funkdaten aller Zähler aus: geprüfte Werte, Vergleich im Portfolio, Vorjahresvergleich und Berichte für Eigentümer.",
 		ogTitle: "Ihre Verbräuche. Klar ausgewertet.",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

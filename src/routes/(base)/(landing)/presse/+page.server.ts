@@ -7,7 +7,7 @@ export const load: PageServerLoad = () => ({
 		// Drafts for the content owner (plan §4.4).
 		title: "Presse: Kontakt, Media Kit und Fakten | Heidi Systems",
 		description:
-			"Pressekontakt, Logos, Unternehmensprofil und die wichtigsten Fakten zu Heidi Systems, dem digitalen Messdienst aus Berlin für Hausverwaltungen in ganz Deutschland.",
+			"Pressekontakt, Logos, Unternehmensprofil und Fakten zu Heidi Systems, dem digitalen Messdienst aus Berlin für Hausverwaltungen.",
 		ogTitle: "Hallo, Presse.",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

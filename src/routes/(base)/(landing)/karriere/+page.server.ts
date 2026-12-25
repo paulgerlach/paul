@@ -12,7 +12,7 @@ export const load: PageServerLoad = async () => ({
 		// Drafts for the content owner (plan §4.6).
 		title: "Karriere: Jobs bei Heidi Systems in Berlin",
 		description:
-			"Bauen Sie mit uns den Messdienst von morgen: Funkzähler, Software und Service aus Berlin. Offene Stellen in Engineering, Operations, Kundenservice und Vertrieb, Initiativbewerbungen willkommen.",
+			"Offene Stellen in Engineering, Operations, Kundenservice und Vertrieb: Bauen Sie mit uns den Messdienst von morgen. Auch initiativ bewerben.",
 		ogTitle: "Bauen Sie mit uns den Messdienst von morgen.",
 		// Until its go-live gate is done (plan §4.6). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

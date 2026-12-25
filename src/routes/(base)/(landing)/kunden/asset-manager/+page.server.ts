@@ -6,10 +6,9 @@ import type { PageServerLoad } from "./$types";
 export const load: PageServerLoad = () => ({
 	seo: {
 		// Drafts for the content owner (plan §4.4).
-		title:
-			"Verbrauchsdaten für Asset Manager und Fonds: das ganze Portfolio auf einen Blick | Heidi Systems",
+		title: "Verbrauchsdaten für Asset Manager | Heidi Systems",
 		description:
-			"Heidi liefert Asset Managern und Fonds eine einheitliche Datenbasis über alle Objekte und Verwaltungen: fernablesbare Zähler, monatliche Verbräuche und Abrechnungen nach HKVO in einem Dashboard.",
+			"Eine Datenbasis für alle Objekte und Verwaltungen: fernablesbare Zähler, monatliche Verbräuche und Abrechnungen in einem Dashboard.",
 		ogTitle: "Verbräuche im ganzen Portfolio. Auf einen Blick.",
 		// Until its go-live gate is done (plan §4.4). Then also add it to the sitemap.
 		noindex: !LAUNCHED,

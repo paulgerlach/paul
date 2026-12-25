@@ -8,7 +8,7 @@ import map from "./map";
 
 const content: RegionContent = {
 	seo: {
-		title: "Messdienstanbieter in ganz Deutschland | Heidi Systems",
+		title: "Messdienstleister für ganz Deutschland | Heidi Systems",
 		description:
 			"Messdienst für Hausverwaltungen in ganz Deutschland: Heidi übernimmt Ihre Zähler sofort und kümmert sich um Montage, Mieterinfo, Ablesung und Abrechnung.",
 		ogTitle: "Messdienst wechseln. In ganz Deutschland.",
@@ -138,7 +138,7 @@ const content: RegionContent = {
 		{
 			question: "Können wir vor Vertragsende wechseln?",
 			answer:
-				"Nein, Sie können sofort wechseln. Mit Ihrer Vollmacht kündigen wir den alten Vertrag für Sie, unabhängig davon, wie lange er noch läuft.",
+				"Ja, Sie können sofort wechseln. Mit Ihrer Vollmacht kündigen wir den alten Vertrag für Sie, unabhängig davon, wie lange er noch läuft.",
 		},
 		{
 			question: "Wer kündigt die Montage bei den Mietern an?",

@@ -1,11 +1,17 @@
+import { MERGED_POST_TARGETS } from "$lib/server/mergedPosts";
+
 export type Redirect = { to: string; status: 301 | 307 };
 
 /**
- * Old URLs of the site and where they live now. Empty since every old URL is
- * a page again (/preise, /geraete and /datenschutzhinweise, 2026-10-23); a
- * URL that moves gets its entry here.
+ * Old URLs of the site and where they live now: the blog posts merged into
+ * another page (mergedPosts.ts). A page URL that moves gets its entry here.
  */
-export const REDIRECTS: Record<string, Redirect> = {};
+export const REDIRECTS: Record<string, Redirect> = Object.fromEntries(
+	Array.from(MERGED_POST_TARGETS, ([uid, to]) => [
+		`/blog/${uid}`,
+		{ to, status: 301 },
+	]),
+);
 
 /** The redirect for a path, ignoring one trailing slash; null if none. */
 export function redirectFor(pathname: string): Redirect | null {

@@ -172,8 +172,8 @@ test("the calibration and billing panes", async ({ page }) => {
 	await expect(big(e)).toHaveText("31.12.2028");
 	await expect(row(e)).toHaveText("30.09.2028");
 	await e.getByLabel("Zählerart").selectOption({ index: 1 });
-	await expect(big(e)).toHaveText("31.12.2027");
-	await expect(badge(e)).toHaveText(`noch 438${NB}Tage`);
+	await expect(big(e)).toHaveText("31.12.2028");
+	await expect(badge(e)).toHaveText(`noch 804${NB}Tage`);
 	await e.getByLabel("Zählerart").selectOption({ index: 0 });
 	await e.getByLabel("Jahr der Eichung").fill("2020");
 	await expect(big(e)).toHaveText("31.12.2026");

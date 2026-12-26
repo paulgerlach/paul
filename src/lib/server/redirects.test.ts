@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { isCitySlug } from "$lib/landing/pages/messdienstanbieter-city/cities";
+import { SITE_PAGES } from "$lib/sitePages";
 import { REDIRECTS, redirectFor, withQuery } from "./redirects";
 
 describe("redirectFor", () => {
@@ -8,7 +9,17 @@ describe("redirectFor", () => {
 			to: "/messdienst/berlin",
 			status: 301,
 		});
-		expect(Object.keys(REDIRECTS)).toHaveLength(191);
+		expect(Object.keys(REDIRECTS)).toHaveLength(194);
+	});
+
+	it("sends the blog URLs ChatGPT invented to a page that answers", () => {
+		expect(redirectFor("/blog/messdienst-kosten")?.to).toBe("/preise");
+		expect(redirectFor("/blog/heizkostenabrechnung-weg/")?.to).toBe(
+			"/kunden/weg-verwaltung",
+		);
+		expect(redirectFor("/blog/heizkostenverordnung-pflichten")?.to).toBe(
+			"/heizkostenverordnung",
+		);
 	});
 
 	it("never redirects twice, nor to a city without a page", () => {
@@ -16,6 +27,8 @@ describe("redirectFor", () => {
 			expect(redirectFor(to)).toBeNull();
 			const city = to.match(/^\/messdienst\/(.+)$/)?.[1];
 			if (city) expect(isCitySlug(city)).toBe(true);
+			else if (!to.startsWith("/blog/"))
+				expect(SITE_PAGES.map((p) => p.path)).toContain(to);
 			else expect(to).toMatch(/^\/blog\/[a-z0-9-]+$/);
 		}
 	});

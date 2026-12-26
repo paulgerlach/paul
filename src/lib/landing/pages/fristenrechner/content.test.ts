@@ -58,7 +58,7 @@ describe("/fristenrechner content", () => {
 		for (const field of [term, renewal, notice])
 			expect(field.options.map((o) => o.value)).toContain(field.default);
 		expect(calculator.calibration.type.options.map((o) => o.years)).toEqual([
-			6, 5, 5,
+			6, 6, 6,
 		]);
 	});
 

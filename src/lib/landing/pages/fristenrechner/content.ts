@@ -89,11 +89,12 @@ export const calculator = {
 	calibration: {
 		type: {
 			label: "Zählerart",
-			// Years of the calibration period; the design's "5w" (Wärmezähler) is 5 too.
+			// Years of the calibration period (Anlage 7 MessEV): six for all three
+			// since November 2021. The design still has five for warm water and heat.
 			options: [
 				{ key: "kalt", years: 6, label: "Kaltwasserzähler (6 Jahre)" },
-				{ key: "warm", years: 5, label: "Warmwasserzähler (5 Jahre)" },
-				{ key: "waerme", years: 5, label: "Wärmezähler (5 Jahre)" },
+				{ key: "warm", years: 6, label: "Warmwasserzähler (6 Jahre)" },
+				{ key: "waerme", years: 6, label: "Wärmezähler (6 Jahre)" },
 			],
 		},
 		year: "Jahr der Eichung",
@@ -235,7 +236,7 @@ export const faq: { title: string; items: FaqItem[] } = {
 		{
 			question: "Wie lange sind Wasser- und Wärmezähler geeicht?",
 			answer:
-				"Kaltwasserzähler 6 Jahre, Warmwasserzähler und Wärmezähler 5 Jahre. Die Eichfrist endet jeweils mit Ablauf des Kalenderjahres. Heizkostenverteiler sind nicht eichpflichtig.",
+				"Sechs Jahre. Das gilt für Kaltwasserzähler, Warmwasserzähler und Wärmezähler. Die Eichfrist endet jeweils mit Ablauf des Kalenderjahres. Heizkostenverteiler sind nicht eichpflichtig.",
 		},
 		{
 			question: "Bis wann muss die Heizkostenabrechnung beim Mieter sein?",

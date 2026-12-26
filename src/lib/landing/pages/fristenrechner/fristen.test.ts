@@ -107,7 +107,7 @@ describe("calibration and billing", () => {
 		const r = calibration(2022, 6);
 		expect(r && f(r.end)).toBe("31.12.2028");
 		expect(r && f(r.plan)).toBe("30.09.2028");
-		expect(calibration(2022, 5)?.end).toBe(day(2027, 11, 31));
+		expect(calibration(2022, 6)?.end).toBe(day(2028, 11, 31));
 	});
 
 	it("ignores years the design ignores", () => {

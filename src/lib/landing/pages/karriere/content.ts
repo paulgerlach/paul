@@ -20,7 +20,7 @@ export const hero = {
 	pill: "Karriere bei Heidi",
 	/** H1: text + the green `<em>` part. */
 	h1: { text: "Bauen Sie mit uns den Messdienst", em: "von morgen." },
-	lead: "Ab 2027 muss jeder Zähler in Deutschland aus der Ferne ablesbar sein. Wir sorgen dafür, dass Hausverwaltungen diesen Umstieg mit einer Unterschrift erledigen. Dafür bringen wir Funkzähler, Software und Service zusammen, von Berlin aus.",
+	lead: "Zähler für Heizung und Warmwasser müssen in Deutschland aus der Ferne ablesbar sein. Wir sorgen dafür, dass Hausverwaltungen diesen Umstieg mit einer Unterschrift erledigen. Dafür bringen wir Funkzähler, Software und Service zusammen, von Berlin aus.",
 	jobs: { text: "Offene Stellen", href: "#stellen" },
 	initiative: "Initiativ bewerben",
 };
@@ -105,7 +105,7 @@ export const reasons = {
 		{
 			icon: "cal",
 			title: "Eine klare Deadline",
-			text: "Die Fernablesepflicht ab 2027 betrifft Bestände in ganz Deutschland. Was wir bauen, wird gebraucht, und zwar jetzt.",
+			text: "Die Fernablesepflicht betrifft Bestände in ganz Deutschland. Was wir bauen, wird gebraucht, und zwar jetzt.",
 			dark: true,
 		},
 		{

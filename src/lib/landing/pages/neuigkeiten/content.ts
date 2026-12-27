@@ -171,7 +171,7 @@ export const deadlines: {
 	rows: [
 		{
 			icon: "wifi",
-			title: "Fernablesbar bis Ende 2026",
+			title: "Fernablesbare Geräte, Stichtag 31.12.2026",
 			text: "Zähler und Heizkostenverteiler, § 5 HeizkostenV",
 			// Jp8tqY82m7FZqMnWU4z9x9
 			href: ROUTE_UPGRADE_NOW,

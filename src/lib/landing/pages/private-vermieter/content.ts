@@ -90,7 +90,7 @@ export const scene = {
 			points: [
 				"Grundlage für die Heizkostenabrechnung nach HKVO",
 				"Monatliche Verbrauchsinfo für Ihre Mieter",
-				"Fernablesbar, wie ab 2027 vorgeschrieben",
+				"Fernablesbar, wie vorgeschrieben",
 			],
 		},
 	] satisfies InfoEntry[],

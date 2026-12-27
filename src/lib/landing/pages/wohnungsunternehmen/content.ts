@@ -178,9 +178,9 @@ export const pain = {
 			text: "Verbrauchsabhängige Verteilung, monatliche Verbrauchsinfo und CO₂-Kostenaufteilung, für jede Einheit.",
 		},
 		{
-			problem: "Umrüstung bis 2027 offen",
-			title: "Fernablesbar bis 2027",
-			text: "Heidi installiert fernablesbare Funkzähler, rechtzeitig vor der Pflicht ab 1.1.2027.",
+			problem: "Umrüstung auf Funk noch offen",
+			title: "Fernablesbar im ganzen Bestand",
+			text: "Heidi installiert fernablesbare Funkzähler, wie sie die Heizkostenverordnung verlangt.",
 		},
 	],
 	links: [

@@ -137,7 +137,7 @@ export const guide = {
 			title: "Fernablesbare Geräte",
 			body: [
 				{
-					p: "Seit dem 1. Dezember 2021 müssen neu eingebaute Zähler und Heizkostenverteiler fernablesbar sein. Bestehende Geräte müssen bis zum 31. Dezember 2026 nachgerüstet oder ersetzt werden.",
+					p: "Seit dem 1. Dezember 2021 müssen neu eingebaute Zähler und Heizkostenverteiler fernablesbar sein. Für bestehende Geräte gilt der Stichtag 31. Dezember 2026.",
 				},
 				{
 					p: "Neue fernablesbare Geräte müssen zudem mit Geräten anderer Hersteller zusammenarbeiten können und sicher an ein Smart-Meter-Gateway anbindbar sein.",
@@ -281,7 +281,7 @@ export const faq: { title: string; items: FaqItem[] } = {
 		},
 		{
 			question:
-				"Was passiert, wenn meine Zähler Ende 2026 nicht fernablesbar sind?",
+				"Was passiert, wenn meine Zähler nach dem 31. Dezember 2026 nicht fernablesbar sind?",
 			answer:
 				"Mieter dürfen ihren Anteil an den Heiz- und Warmwasserkosten dann um 3 % kürzen, solange die Geräte nicht fernablesbar sind (§ 12 HeizkostenV). Heidi rüstet Bestände mit fernablesbaren Funkzählern aus.",
 			// Jp8tqY82m7FZqMnWU4z9x9 ("Jetzt noch umrüsten")

@@ -35,7 +35,7 @@
 			label: "Fernablesbare Funkzähler",
 			values: ["y", "t"],
 			detail:
-				"Heidi installiert fernablesbare Funkzähler, wie sie ab 2027 vorgeschrieben sind.",
+				"Heidi installiert fernablesbare Funkzähler, wie sie vorgeschrieben sind.",
 		},
 		{
 			label: "uVI jeden Monat automatisch",

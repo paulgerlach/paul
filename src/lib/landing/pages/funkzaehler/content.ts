@@ -92,7 +92,7 @@ export const list = {
 
 export const statement = {
 	label: "Worum es geht",
-	text: "Ab 2027 müssen Zähler fernablesbar sein. Heidi stattet Ihre Liegenschaften mit Funkzählern für Heizung, Warm- und Kaltwasser aus, dazu mit vernetzten Rauchwarnmeldern. Die Werte kommen verschlüsselt per Funk in Ihr Dashboard. Zum Ablesen muss niemand mehr in die Wohnung.",
+	text: "Zähler für Heizung und Warmwasser müssen fernablesbar sein. Heidi stattet Ihre Liegenschaften mit Funkzählern für Heizung, Warm- und Kaltwasser aus, dazu mit vernetzten Rauchwarnmeldern. Die Werte kommen verschlüsselt per Funk in Ihr Dashboard. Zum Ablesen muss niemand mehr in die Wohnung.",
 };
 
 export type DeviceKey =
@@ -227,7 +227,7 @@ export const rows = {
 			tag: "Fernablesung",
 			title: ["Ablesen ohne", "Wohnungstermin."],
 			paragraphs: [
-				"Alle Geräte sind fernablesbar und erfüllen damit die Pflicht, die ab dem 1.1.2027 gilt.",
+				"Alle Geräte sind fernablesbar und erfüllen damit die Pflicht zur Fernablesung.",
 				"Die Daten kommen verschlüsselt per Funk und liegen auf Servern in Deutschland.",
 			],
 			tile: "bill",
@@ -331,7 +331,7 @@ export const numbers = {
 		{ value: "0", text: "Ablesetermine in der Wohnung" },
 		{
 			value: "1.1.2027",
-			text: "Ab dann müssen Zähler fernablesbar sein",
+			text: "Ab diesem Tag müssen Zähler fernablesbar sein",
 			compact: true,
 		},
 	] satisfies Figure[] as Figure[],
@@ -398,7 +398,7 @@ export const faq = {
 		{
 			question: "Bis wann müssen Zähler fernablesbar sein?",
 			answer:
-				"Nach der Heizkostenverordnung müssen Zähler und Heizkostenverteiler ab dem 1.1.2027 fernablesbar sein.",
+				"Nach der Heizkostenverordnung gilt für ältere Zähler und Heizkostenverteiler der Stichtag 31. Dezember 2026. Danach dürfen Mieter um 3 % kürzen, solange die Fernablesung fehlt.",
 			// Jp8tqY82m7FZqMnWU4z9x9 ("Jetzt noch umrüsten")
 			more: { text: "Jetzt noch umrüsten", href: ROUTE_UPGRADE_NOW },
 		},

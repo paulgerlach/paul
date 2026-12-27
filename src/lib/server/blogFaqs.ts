@@ -28,7 +28,7 @@ export const BLOG_FAQS = {
 		{
 			question: "Müssen ältere Zähler auf Funk umgerüstet werden?",
 			answer:
-				"Ja. Geräte für Heizung und Warmwasser müssen in der Regel bis zum 31. Dezember 2026 fernablesbar sein (§ 5 HeizkostenV).",
+				"Ja. Geräte für Heizung und Warmwasser müssen in der Regel fernablesbar sein (§ 5 HeizkostenV). Stichtag für ältere Geräte ist der 31. Dezember 2026. Danach dürfen Mieter um 3 % kürzen, solange die Fernablesung fehlt.",
 		},
 		{
 			question: "Gilt die Pflicht auch für Kaltwasserzähler?",
@@ -122,7 +122,7 @@ export const BLOG_FAQS = {
 		{
 			question: "Müssen Heizkostenverteiler funken?",
 			answer:
-				"In der Regel ja. Ältere Geräte ohne Funk sind bis zum 31. Dezember 2026 umzurüsten oder auszutauschen (§ 5 HeizkostenV).",
+				"In der Regel ja. Für ältere Geräte ohne Funk gilt der Stichtag 31. Dezember 2026 (§ 5 HeizkostenV). Wer ihn nicht einhält, sollte die Umrüstung sofort beauftragen.",
 		},
 		{
 			question: "Darf ein Mieter den Einbau verweigern?",

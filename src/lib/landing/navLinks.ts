@@ -160,7 +160,7 @@ export const landingNav: LandingNavGroup[] = [
 					},
 					{
 						title: "Jetzt noch umrüsten",
-						text: "Fernablesbar bis 1.1.2027",
+						text: "Pflicht zur Fernablesung erfüllen",
 						href: ROUTE_UPGRADE_NOW,
 					},
 					{

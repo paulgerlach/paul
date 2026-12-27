@@ -607,7 +607,7 @@ export const faq = {
 		{
 			question: "Was ist mit Zählern, die nicht funkfähig sind?",
 			answer:
-				"Ab dem 1.1.2027 müssen Zähler und Heizkostenverteiler fernablesbar sein. Nicht funkfähige Geräte rüstet Heidi auf eigene Funkzähler um.",
+				"Zähler und Heizkostenverteiler müssen fernablesbar sein, Stichtag für ältere Geräte ist der 31. Dezember 2026. Nicht funkfähige Geräte rüstet Heidi auf eigene Funkzähler um.",
 			// Jp8tqY82m7FZqMnWU4z9x9 ("Jetzt noch umrüsten")
 			more: { text: "Jetzt noch umrüsten", href: ROUTE_UPGRADE_NOW },
 		},

@@ -160,7 +160,7 @@ export const milestones: {
 			date: "2026-12-31",
 			dateText: "31. Dezember 2026",
 			title: "Bestand fernablesbar",
-			text: `Auch bestehende Geräte müssen bis dahin fernablesbar sein, sonst droht ein Kürzungsrecht von 3${NB}%.`,
+			text: `Stichtag für bestehende Geräte. Sind sie danach nicht fernablesbar, gilt ein Kürzungsrecht von 3${NB}%.`,
 			law: `§${NB}5, §${NB}12 HeizkostenV`,
 			hot: true,
 		},
@@ -244,7 +244,7 @@ export const faq: { title: string; items: FaqItem[] } = {
 		},
 		{
 			question: "Bis wann müssen bestehende Zähler fernablesbar sein?",
-			answer: `Bis zum 31. Dezember 2026 (§${NB}5 HeizkostenV). Danach dürfen Mieter ihren Anteil um 3${NB}% kürzen, solange die Geräte nicht fernablesbar sind (§${NB}12 HeizkostenV).`,
+			answer: `Stichtag ist der 31. Dezember 2026 (§${NB}5 HeizkostenV). Danach dürfen Mieter ihren Anteil um 3${NB}% kürzen, solange die Geräte nicht fernablesbar sind (§${NB}12 HeizkostenV).`,
 		},
 	],
 };

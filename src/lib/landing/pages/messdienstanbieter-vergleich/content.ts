@@ -250,7 +250,7 @@ export const tips = {
 		},
 		{
 			title: "Sind alle Geräte fernablesbar?",
-			text: "Bis 31.12.2026 müssen Heizkostenverteiler, Wärme- und Warmwasserzähler fernablesbar sein. Sonst dürfen Mieter um 3 % kürzen.",
+			text: "Heizkostenverteiler, Wärme- und Warmwasserzähler müssen fernablesbar sein. Fehlt das nach dem 31.12.2026, dürfen Mieter um 3 % kürzen.",
 			// Jp8tqY82m7FZqMnWU4z9x9 ("Jetzt noch umrüsten")
 			link: { text: "Zur Umrüstpflicht", href: ROUTE_UPGRADE_NOW },
 		},

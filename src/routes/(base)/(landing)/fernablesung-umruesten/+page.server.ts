@@ -8,8 +8,8 @@ export const load: PageServerLoad = async () => ({
 	seo: {
 		title: "Umrüstpflicht 2026: Zähler auf Funk | Heidi Systems",
 		description:
-			"Bis 31.12.2026 müssen Heizkostenverteiler und Wärmezähler fernablesbar sein, sonst dürfen Mieter um 3\u00a0% kürzen. Heidi rüstet um, die Installation ist kostenlos.",
-		ogTitle: "Nur noch wenige Monate bis zur Umrüstpflicht.",
+			"Zähler noch nicht fernablesbar? Nach dem 31.12.2026 dürfen Mieter um 3\u00a0% kürzen. Heidi rüstet auf Funk um, die Installation ist kostenlos.",
+		ogTitle: "Umrüstpflicht: Zähler jetzt auf Funk umstellen.",
 		// Until its go-live gate is done (plan §4.8). Then also add it to the sitemap.
 		noindex: !LAUNCHED,
 		keepCanonical: true,

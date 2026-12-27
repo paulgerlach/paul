@@ -131,9 +131,9 @@ export const rows = {
 		},
 		{
 			tag: "Zukunft",
-			title: ["Fernablesbar", "bis 2027."],
+			title: ["Bereit für die", "Fernablesung."],
 			paragraphs: [
-				"Ab dem 1.1.2027 muss jeder Zähler fernablesbar sein. Wir planen die Umrüstung gemeinsam, Liegenschaft für Liegenschaft.",
+				"Zähler für Heizung und Warmwasser müssen fernablesbar sein. Wir planen die Umrüstung gemeinsam, Liegenschaft für Liegenschaft.",
 				"Ihre Kunden bekommen Mieterportal, Dashboard und Heizkostenabrechnung auf Knopfdruck.",
 			],
 			tile: "calendar",
@@ -197,7 +197,7 @@ export const bill = {
 			label: "Kunden suchen selbst neuen Anbieter",
 			value: "unsicher",
 		},
-		{ kind: "cut", label: "Umrüstung bis 2027 offen", value: "offen" },
+		{ kind: "cut", label: "Umrüstung auf Funk offen", value: "offen" },
 		{ kind: "ok", label: "Kunden persönlich übergeben" },
 		{ kind: "ok", label: "Abrechnungen laufen weiter" },
 	],

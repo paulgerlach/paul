@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { fresh, makeOffer, newGroup, type State } from "./model";
+import { fresh, makeOffer, newGroup, numberOffer, type State } from "./model";
 import { sheet, sheetSlots, type Sheet } from "./sheet";
 
 /** 6 flats, 6 cold water meters on the wall, a bill with a note. */
@@ -42,7 +42,7 @@ function building(): State {
 		ort: "Berlin",
 		hin: "",
 	};
-	s.ang = makeOffer(Date.UTC(2026, 9, 22), 0);
+	s.ang = numberOffer(makeOffer(Date.UTC(2026, 9, 22)), 1);
 	return s;
 }
 
@@ -95,7 +95,7 @@ describe("sheet", () => {
 			)?.a,
 		).toBe("Aufputz");
 		expect(answer(sh, "Ihr Angebot", "Angebotsnummer")?.a).toBe(
-			"2026-AN100000",
+			"2026-AN340001",
 		);
 		expect(answer(sh, "Ihr Angebot", "Geräte")?.a).toContain(
 			"6 × Funk Kaltwasserzähler\n1 × Funk-Gateway",

@@ -140,8 +140,9 @@ export const selfServiceStateSchema = z.object({
 	kom: note,
 	ang: z
 		.object({
-			id: z.string().regex(/^\d{6}$/),
-			nr: z.string().regex(/^\d{4}-AN\d{6}$/),
+			// Empty until the server assigned the number.
+			id: z.string().regex(/^(\d{6,9})?$/),
+			nr: z.string().regex(/^(\d{4}-AN\d{6,9})?$/),
 			ts: z.number(),
 			noted: z.boolean().optional(),
 			sent: z.boolean().optional(),
@@ -199,6 +200,8 @@ export type OfferFile = z.infer<typeof offerFile>;
 export type OfferResponse = {
 	success: true;
 	ref?: { id: string; key: string };
+	/** The number the server assigned. */
+	offer?: { id: string; nr: string };
 	/** Upload URLs for the request's files at `i` that had no `path`. */
 	uploads?: { i: number; path: string; url: string }[];
 };

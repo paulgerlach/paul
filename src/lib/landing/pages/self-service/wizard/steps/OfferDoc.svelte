@@ -39,7 +39,7 @@
 			</div>
 			<div class="r">
 				{#each OFFER_COMPANY.sender as line (line)}{line}<br
-					/>{/each}Angebotsnummer: {part.nr}
+					/>{/each}Angebotsnummer: {part.nr || "–"}
 			</div>
 		</div>
 		<div class="dp-meta">
@@ -47,7 +47,7 @@
 				<b>Liegenschaftsadresse</b>{#each property as line, i (i)}{#if i}<br
 						/>{/if}{line}{/each}
 			</div>
-			<div><b>Objekt ID</b>{offer.id}</div>
+			<div><b>Objekt ID</b>{offer.id || "–"}</div>
 			<div class="r"><b>Angebotsdatum</b>{dates.date}</div>
 		</div>
 	{/if}

@@ -8,6 +8,7 @@ import {
 	hintsFor,
 	liveRows,
 	makeOffer,
+	numberOffer,
 	newGroup,
 	nextGroupId,
 	offerDates,
@@ -412,7 +413,7 @@ describe("priceList", () => {
 });
 
 describe("offerParts", () => {
-	const o = makeOffer(Date.UTC(2026, 9, 22), 0);
+	const o = numberOffer(makeOffer(Date.UTC(2026, 9, 22)), 1);
 
 	it("puts the billing into its own document", () => {
 		const s = building();
@@ -420,7 +421,7 @@ describe("offerParts", () => {
 		const p = positions(calc(s));
 		const [g, a] = offerParts(s, o);
 		expect([g.nr, g.of, g.title]).toEqual([
-			"2026-AN100000-G",
+			"2026-AN340001-G",
 			"1 von 2",
 			"Gerätemiete und Service",
 		]);
@@ -430,7 +431,7 @@ describe("offerParts", () => {
 		expect(g.p.year).toBe(p.year - 6 * 27.5);
 		expect(g.p.first).toBe(g.p.year + p.sO);
 		expect([a.nr, a.of, a.title]).toEqual([
-			"2026-AN100000-A",
+			"2026-AN340001-A",
 			"2 von 2",
 			"Heizkostenabrechnung",
 		]);
@@ -442,7 +443,7 @@ describe("offerParts", () => {
 		s.leist = "b";
 		const parts = offerParts(s, o);
 		expect(parts.map((x) => [x.kind, x.nr, x.of])).toEqual([
-			["g", "2026-AN100000", "1 von 1"],
+			["g", "2026-AN340001", "1 von 1"],
 		]);
 	});
 
@@ -451,9 +452,9 @@ describe("offerParts", () => {
 		s.kauf = "beides";
 		const parts = offerParts(s, o);
 		expect(parts.map((x) => [x.id, x.nr, x.of, x.title])).toEqual([
-			["g", "2026-AN100000-M", "1 von 3", "Gerätemiete und Service"],
-			["k", "2026-AN100000-K", "2 von 3", "Gerätekauf und Service"],
-			["a", "2026-AN100000-A", "3 von 3", "Heizkostenabrechnung"],
+			["g", "2026-AN340001-M", "1 von 3", "Gerätemiete und Service"],
+			["k", "2026-AN340001-K", "2 von 3", "Gerätekauf und Service"],
+			["a", "2026-AN340001-A", "3 von 3", "Heizkostenabrechnung"],
 		]);
 		const k = parts[1].p;
 		expect(k).toMatchObject({ buy: true, sM: 0, sK: 1453 });
@@ -464,9 +465,21 @@ describe("offerParts", () => {
 describe("the offer", () => {
 	it("numbers and dates it in Berlin, valid for 60 days", () => {
 		// 22.10.2026, 23:30 UTC is already the 23rd in Berlin.
-		const o = makeOffer(Date.UTC(2026, 9, 22, 23, 30), 0.5);
-		expect(o).toMatchObject({ id: "550000", nr: "2026-AN550000" });
+		const o = numberOffer(makeOffer(Date.UTC(2026, 9, 22, 23, 30)), 12);
+		expect(o).toMatchObject({ id: "340012", nr: "2026-AN340012" });
 		expect(offerDates(o)).toEqual({ date: "23.10.2026", valid: "21.12.2026" });
+	});
+
+	it("goes on past 9,999 and takes the year from Berlin", () => {
+		// 31.12.2026, 23:30 UTC is already 2027 in Berlin.
+		const o = makeOffer(Date.UTC(2026, 11, 31, 23, 30));
+		expect(numberOffer(o, 9999).nr).toBe("2027-AN349999");
+		expect(numberOffer(o, 10000).nr).toBe("2027-AN3410000");
+	});
+
+	it("has no number, so no suffix, until the server assigned it", () => {
+		const parts = offerParts(building(), makeOffer(Date.UTC(2026, 9, 22)));
+		expect(parts.map((x) => x.nr)).toEqual(["", ""]);
 	});
 
 	it("addresses the company and names the file after the street", () => {
@@ -493,12 +506,12 @@ describe("the offer", () => {
 			"Hauptstr. 1/2",
 			"10115 Berlin",
 		]);
-		const o = makeOffer(Date.UTC(2026, 9, 22), 0);
+		const o = numberOffer(makeOffer(Date.UTC(2026, 9, 22)), 1);
 		expect(offerFileName(s, o)).toBe(
-			"Heidi Systems - Angebot 100000, Hauptstr. 12.pdf",
+			"Heidi Systems - Angebot 340001, Hauptstr. 12.pdf",
 		);
 		expect(offerFileName(s, o, "Heizkostenabrechnung")).toBe(
-			"Heidi Systems - Angebot Heizkostenabrechnung 100000, Hauptstr. 12.pdf",
+			"Heidi Systems - Angebot Heizkostenabrechnung 340001, Hauptstr. 12.pdf",
 		);
 	});
 });

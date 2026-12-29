@@ -481,6 +481,8 @@ export class SelfService {
 		const old = this.saved;
 		if (!old) return;
 		this.s = { ...fresh(), ...old };
+		// The link to the stored offer is gone, so it's a new one with a new number.
+		if (!this.s.ang?.sent) this.s.ang = null;
 		this.s.cur = Math.min(this.s.cur, steps(this.s).length - 2);
 		this.saved = null;
 		this.#move();
@@ -511,9 +513,9 @@ export class SelfService {
 		this.#move();
 	}
 
-	/** On the offer step: the offer's number, and Heidi hears of it once. */
+	/** On the offer step: the offer, and Heidi hears of it once. */
 	#makeOffer() {
-		this.s.ang ??= makeOffer(Date.now(), Math.random());
+		this.s.ang ??= makeOffer(Date.now());
 		if (this.s.ang.noted) return;
 		this.s.ang.noted = true;
 		const path = pathOf(this.s);
@@ -549,6 +551,7 @@ export class SelfService {
 	}
 
 	async #post(stage: "created" | "requested") {
+		const offer = this.s.ang;
 		const slots = sheetSlots(sheet(this.s));
 		const sent = Object.entries(this.files)
 			.filter(([id]) => slots.has(id))
@@ -574,6 +577,7 @@ export class SelfService {
 		});
 		const body = (await res.json().catch(() => ({}))) as Partial<OfferResponse>;
 		if (body.ref) this.#ref = body.ref;
+		if (body.offer && offer) Object.assign(offer, body.offer);
 		if (body.uploads?.length)
 			await this.#upload(
 				body.uploads,

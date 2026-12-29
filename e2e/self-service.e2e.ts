@@ -191,7 +191,8 @@ test("makes the offer and sends it on request", async ({ page }) => {
 			"Inbetriebnahme Funksystem / OMS: 18,00 €",
 		].join("\n"),
 	});
-	expect(created.offer_number).toMatch(/^\d{4}-AN\d{6}$/);
+	expect(created.offer_number).toMatch(/^\d{4}-AN34\d{4,}$/);
+	await expect(check.locator(".ss-conf-d")).toContainText(created.offer_number);
 	// The questions and answers as stored, as a JSON string.
 	expect(typeof created.answers).toBe("string");
 	const answers = JSON.parse(created.answers) as {

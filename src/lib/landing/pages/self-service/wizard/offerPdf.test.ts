@@ -1,6 +1,13 @@
 import { writeFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { fresh, makeOffer, newGroup, offerParts, type State } from "./model";
+import {
+	fresh,
+	makeOffer,
+	newGroup,
+	numberOffer,
+	offerParts,
+	type State,
+} from "./model";
 import { offerPdf } from "./offerPdf";
 
 function building(rows = 1): State {
@@ -39,7 +46,7 @@ function building(rows = 1): State {
 const latin1 = (bytes: Uint8Array) => Buffer.from(bytes).toString("latin1");
 
 function parts(s: State) {
-	const offer = makeOffer(Date.UTC(2026, 10, 2), 0.5);
+	const offer = numberOffer(makeOffer(Date.UTC(2026, 10, 2)), 12);
 	return {
 		offer,
 		list: offerParts(s, offer),

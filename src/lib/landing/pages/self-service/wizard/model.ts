@@ -88,8 +88,8 @@ export type BillingAddress = {
 };
 
 /**
- * The offer once made: its number and when (ms); `noted` once Heidi heard of
- * it, `sent` once requested by email.
+ * The offer once made: its number (`id`: the digits alone; both empty until
+ * the server assigned them) and when (ms); `noted` once Heidi heard of it, `sent` once requested by email.
  */
 export type Offer = {
 	id: string;
@@ -1389,7 +1389,7 @@ export function offerParts(s: State, o: Offer): OfferPart[] {
 		id: kind === "a" ? "a" : p.buy && both ? "k" : "g",
 		nr:
 			o.nr +
-			(docs.length > 1
+			(o.nr && docs.length > 1
 				? kind === "a"
 					? "-A"
 					: both
@@ -1439,10 +1439,18 @@ export function priceList(s: State) {
 	return lines.join("\n");
 }
 
-/** A new offer: a six-digit id and its number (`angMeta`). */
-export function makeOffer(now: number, random: number): Offer {
-	const id = String(100000 + Math.floor(random * 900000));
-	return { id, nr: `${berlinDay(now).y}-AN${id}`, ts: now };
+/** A new offer; the server assigns its number when it stores it. */
+export function makeOffer(now: number): Offer {
+	return { id: "", nr: "", ts: now };
+}
+
+/**
+ * The offer with its number, "2026-AN340001" for the first: the year in
+ * Berlin, "34" and the count, at least four digits (the 10,000th has five).
+ */
+export function numberOffer(o: Offer, count: number): Offer {
+	const id = `34${String(count).padStart(4, "0")}`;
+	return { ...o, id, nr: `${berlinDay(o.ts).y}-AN${id}` };
 }
 
 function berlinDay(ts: number) {

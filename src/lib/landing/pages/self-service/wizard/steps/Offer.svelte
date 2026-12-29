@@ -33,10 +33,12 @@
 				individuellen Angebot bei Ihnen, per E-Mail an <b>{mail}</b>.
 			</p>
 			<dl class="ss-conf-d">
-				<div>
-					<dt>Anfragenummer</dt>
-					<dd>{offer.nr}</dd>
-				</div>
+				{#if offer.nr}
+					<div>
+						<dt>Anfragenummer</dt>
+						<dd>{offer.nr}</dd>
+					</div>
+				{/if}
 				<div>
 					<dt>Liegenschaft</dt>
 					<dd>{propertyLines(w.s).join(", ")}</dd>
@@ -53,7 +55,9 @@
 		<div class="ss-res-ok">
 			<span class="okb"><Markup html={CHECK} /></span><span
 				>Um den Vorgang abzuschließen, lassen Sie sich das Angebot bitte an Ihre
-				angegebene E-Mail-Adresse zusenden. Die Angebotsnummer lautet {offer.nr}.</span
+				angegebene E-Mail-Adresse zusenden.{offer.nr
+					? ` Die Angebotsnummer lautet ${offer.nr}.`
+					: ""}</span
 			>
 		</div>
 		<div class="ss-send1 top">
@@ -72,7 +76,7 @@
 				Das Senden hat leider nicht geklappt. Bitte versuchen Sie es noch einmal
 				oder schreiben Sie an <a
 					href="mailto:{OFFER_COMPANY.mailbox}?subject={encodeURIComponent(
-						`Angebot ${offer.nr}`,
+						`Angebot ${offer.nr}`.trim(),
 					)}">{OFFER_COMPANY.mailbox}</a
 				>.
 			{/if}

@@ -43,7 +43,7 @@ export const BLOG_FAQS = {
 		{
 			question: "Was kostet die Umrüstung mit Heidi Systems?",
 			answer:
-				"Die Installation ist kostenlos. Sie zahlen einen monatlichen Preis je Gerät und, wenn gewünscht, einen Preis je Wohnung für die Abrechnung.",
+				"Das hängt von der Zahl der Geräte und den gewünschten Leistungen ab. Sie zahlen einen monatlichen Preis je Gerät und, wenn gewünscht, einen Preis je Wohnung für die Abrechnung. Den Einbau übernimmt Heidi Systems.",
 		},
 	],
 	schnittstellen: [
@@ -241,7 +241,7 @@ export const BLOG_FAQS = {
 		{
 			question: "Was kostet Heidi Systems?",
 			answer:
-				"Die Installation ist kostenlos. Sie zahlen einen monatlichen Preis je Gerät und, wenn gewünscht, einen Preis je Wohnung für die Abrechnung.",
+				"Das hängt von der Zahl der Geräte und den gewünschten Leistungen ab. Sie zahlen einen monatlichen Preis je Gerät und, wenn gewünscht, einen Preis je Wohnung für die Abrechnung. Den Einbau übernimmt Heidi Systems.",
 		},
 	],
 	hausverwaltung: [

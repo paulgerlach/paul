@@ -352,7 +352,7 @@ export const faq = {
 		},
 		{
 			question: "Meine Zähler sind noch nicht fernablesbar. Was jetzt?",
-			answer: `Bestehende Zähler und Heizkostenverteiler müssen bis zum 31.${NB}Dezember 2026 fernablesbar sein. Heidi baut fernablesbare Funkzähler ein, kündigt die Montage 14${NB}Tage vorher bei Ihren Mietern an und übernimmt danach Ablesung und Abrechnung.`,
+			answer: `Seit dem 1.${NB}Januar 2027 müssen auch ältere Zähler und Heizkostenverteiler in der Regel fernablesbar sein. Heidi baut fernablesbare Funkzähler ein, kündigt die Montage 14${NB}Tage vorher bei Ihren Mietern an und übernimmt danach Ablesung und Abrechnung.`,
 		},
 		{
 			question:

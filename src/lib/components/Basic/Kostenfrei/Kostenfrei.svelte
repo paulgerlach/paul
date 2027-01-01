@@ -43,7 +43,7 @@
 	<h5
 		class="mb-9 text-center text-[45px] leading-[54px] text-dark_text max-medium:text-2xl"
 	>
-		Kostenfrei nachrüsten
+		Jetzt auf Funk umrüsten
 	</h5>
 	<a
 		class="mx-auto flex w-fit cursor-pointer items-center justify-center rounded-halfbase bg-green px-[104px] py-5 text-center text-lg text-white transition hover:opacity-80 max-medium:w-full max-medium:px-10 max-medium:py-3 max-small:text-base"
@@ -52,7 +52,7 @@
 		Jetzt installieren lassen
 	</a>
 	<p class="text-center text-[15px] text-dark_text">
-		Kostenfreie Installation der Funkgeräte
+		Heidi übernimmt den Einbau der Funkgeräte
 	</p>
 	<div
 		class="mt-16 mb-28 flex items-center justify-center gap-24 max-large:grid max-large:grid-cols-2 max-large:gap-16 max-medium:my-10 max-medium:grid-cols-1 max-medium:gap-10 max-small:gap-5"
